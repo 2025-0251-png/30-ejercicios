@@ -1,0 +1,15 @@
+C:\Users\User\source\repos\MenuDeOpciones\MenuDeOpciones\bin\Debug\net10.0\MenuDeOpciones.exe
+C:\Users\User\source\repos\MenuDeOpciones\MenuDeOpciones\bin\Debug\net10.0\MenuDeOpciones.deps.json
+C:\Users\User\source\repos\MenuDeOpciones\MenuDeOpciones\bin\Debug\net10.0\MenuDeOpciones.runtimeconfig.json
+C:\Users\User\source\repos\MenuDeOpciones\MenuDeOpciones\bin\Debug\net10.0\MenuDeOpciones.dll
+C:\Users\User\source\repos\MenuDeOpciones\MenuDeOpciones\bin\Debug\net10.0\MenuDeOpciones.pdb
+C:\Users\User\source\repos\MenuDeOpciones\MenuDeOpciones\obj\Debug\net10.0\MenuDeOpciones.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\source\repos\MenuDeOpciones\MenuDeOpciones\obj\Debug\net10.0\MenuDeOpciones.AssemblyInfoInputs.cache
+C:\Users\User\source\repos\MenuDeOpciones\MenuDeOpciones\obj\Debug\net10.0\MenuDeOpciones.AssemblyInfo.cs
+C:\Users\User\source\repos\MenuDeOpciones\MenuDeOpciones\obj\Debug\net10.0\MenuDeOpciones.csproj.CoreCompileInputs.cache
+C:\Users\User\source\repos\MenuDeOpciones\MenuDeOpciones\obj\Debug\net10.0\MenuDeOpciones.sourcelink.json
+C:\Users\User\source\repos\MenuDeOpciones\MenuDeOpciones\obj\Debug\net10.0\MenuDeOpciones.dll
+C:\Users\User\source\repos\MenuDeOpciones\MenuDeOpciones\obj\Debug\net10.0\refint\MenuDeOpciones.dll
+C:\Users\User\source\repos\MenuDeOpciones\MenuDeOpciones\obj\Debug\net10.0\MenuDeOpciones.pdb
+C:\Users\User\source\repos\MenuDeOpciones\MenuDeOpciones\obj\Debug\net10.0\MenuDeOpciones.genruntimeconfig.cache
+C:\Users\User\source\repos\MenuDeOpciones\MenuDeOpciones\obj\Debug\net10.0\ref\MenuDeOpciones.dll
